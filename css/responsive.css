@@ -21,8 +21,8 @@
   .container {
     max-width: 1024px;
   }
-  section{
-    margin-top: 80pc;
+  section {
+    margin-top: 80px;
     margin-bottom: 80px;
   }
   .header__container {
@@ -51,9 +51,10 @@
     max-width: 648px;
   }
   .aboutMe__section {
-    font-size: 2rem;
-    line-height: 2.5rem;
     margin: 80px auto;
+    & img {
+      display: none;
+    }
   }
   /* Skills */
   .skills__grid_container {
@@ -76,10 +77,12 @@
   }
   .section__title {
     text-align: center;
+    font-size: 2rem;
+    line-height: 2.5rem;
   }
   .container {
     max-width: 475px;
-    padding: 0 1rem;
+    padding: 0px 1rem;
   }
   header {
     margin-top: 20px;
@@ -95,5 +98,4 @@
   .aboutMe__content_container {
     border-radius: 2rem;
   }
-
 }

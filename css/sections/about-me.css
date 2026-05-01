@@ -42,7 +42,7 @@
   }
 
   & p {
-    color: var(--b-600);
+    color: var(--n-600);
     padding: 0 1rem;
   }
 }
